@@ -1,4 +1,6 @@
 # 💸 Controle Financeiro
 
-Documentação do projeto de Controle Financeiro Pessoal.
 
+## Sumário
+
+- [Arquitetura do Projeto](https://github.com/Renan-Guedes/ControleFinanceiro/wiki/Arquitetura-do-Projeto)
