@@ -1,6 +1,6 @@
 **O projeto segue o modelo de arquitetura em camadas, com separação clara entre responsabilidades:**
 
-## Camadas:
+## Camadas
 - **Domain**: Contém as entidades e interfaces.
 - **Application**: Contém os casos de uso ( serviços ) e regras de negócio.
 - **Infra**: Responsável por conectar a aplicação ao mundo externo ( Bancos de Dados, API's, serviços externos... ).
