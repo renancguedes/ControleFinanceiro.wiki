@@ -1,8 +1,4 @@
-![alt](url)
-
-📊 Diagrama Entidade-Relacionamento
-
-O diagrama completo está disponível no [dbdiagram.io](https://dbdiagram.io/d/ControleFinanceiro-68d1e6ba7c85fb9961e0cb02)
+# [Clique aqui](https://dbdiagram.io/d/ControleFinanceiro-68d1e6ba7c85fb9961e0cb02) para acessar o diagrama completo
 
 ***
 
@@ -12,17 +8,7 @@ Representa a pessoa que utiliza o sistema.
 
 Relacionamentos:
 
-Possui vários Bancos
-
-Possui várias Categorias
-
-Possui vários Gastos Fixos
-
-Possui várias Carteiras
-
-Possui várias Transações
-
-Campos principais: Nome, Email, SenhaHash
+Possui vários Bancos | Categorias | Gastos Fixos | Carteiras | Transações
 
 ***
 
